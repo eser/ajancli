@@ -1,0 +1,191 @@
+{
+  "components": {
+    "configfx": {
+      "requires": [
+        "lib"
+      ],
+      "files": [
+        {
+          "kind": "folder",
+          "provider": "github",
+          "source": "https://github.com/eser/ajan/tree/main/configfx",
+          "target": "pkg/ajan/configfx"
+        }
+      ]
+    },
+    "connfx": {
+      "requires": [
+        "configfx"
+      ],
+      "files": [
+        {
+          "kind": "folder",
+          "provider": "github",
+          "source": "https://github.com/eser/ajan/tree/main/connfx",
+          "target": "pkg/ajan/connfx"
+        }
+      ]
+    },
+    "datafx": {
+      "requires": [
+        "configfx",
+        "connfx"
+      ],
+      "files": [
+        {
+          "kind": "folder",
+          "provider": "github",
+          "source": "https://github.com/eser/ajan/tree/main/datafx",
+          "target": "pkg/ajan/datafx"
+        }
+      ]
+    },
+    "di": {
+      "files": [
+        {
+          "kind": "folder",
+          "provider": "github",
+          "source": "https://github.com/eser/ajan/tree/main/di",
+          "target": "pkg/ajan/di"
+        }
+      ]
+    },
+    "eventsfx": {
+      "requires": [
+        "configfx"
+      ],
+      "files": [
+        {
+          "kind": "folder",
+          "provider": "github",
+          "source": "https://github.com/eser/ajan/tree/main/eventsfx",
+          "target": "pkg/ajan/eventsfx"
+        }
+      ]
+    },
+    "grpcfx": {
+      "requires": [
+        "configfx",
+        "connfx"
+      ],
+      "files": [
+        {
+          "kind": "folder",
+          "provider": "github",
+          "source": "https://github.com/eser/ajan/tree/main/grpcfx",
+          "target": "pkg/ajan/grpcfx"
+        }
+      ]
+    },
+    "httpclient": {
+      "requires": [
+        "configfx"
+      ],
+      "files": [
+        {
+          "kind": "folder",
+          "provider": "github",
+          "source": "https://github.com/eser/ajan/tree/main/httpclient",
+          "target": "pkg/ajan/httpclient"
+        }
+      ]
+    },
+    "httpfx": {
+      "requires": [
+        "lib",
+        "configfx",
+        "results"
+      ],
+      "files": [
+        {
+          "kind": "folder",
+          "provider": "github",
+          "source": "https://github.com/eser/ajan/tree/main/httpfx",
+          "target": "pkg/ajan/httpfx"
+        }
+      ]
+    },
+    "lib": {
+      "files": [
+        {
+          "kind": "folder",
+          "provider": "github",
+          "source": "https://github.com/eser/ajan/tree/main/lib",
+          "target": "pkg/ajan/lib"
+        }
+      ]
+    },
+    "logfx": {
+      "requires": [
+        "configfx"
+      ],
+      "files": [
+        {
+          "kind": "folder",
+          "provider": "github",
+          "source": "https://github.com/eser/ajan/tree/main/logfx",
+          "target": "pkg/ajan/logfx"
+        }
+      ]
+    },
+    "metricsfx": {
+      "requires": [
+        "configfx"
+      ],
+      "files": [
+        {
+          "kind": "folder",
+          "provider": "github",
+          "source": "https://github.com/eser/ajan/tree/main/metricsfx",
+          "target": "pkg/ajan/metricsfx"
+        }
+      ]
+    },
+    "processfx": {
+      "files": [
+        {
+          "kind": "folder",
+          "provider": "github",
+          "source": "https://github.com/eser/ajan/tree/main/processfx",
+          "target": "pkg/ajan/processfx"
+        }
+      ]
+    },
+    "results": {
+      "requires": [
+        "lib"
+      ],
+      "files": [
+        {
+          "kind": "folder",
+          "provider": "github",
+          "source": "https://github.com/eser/ajan/tree/main/results",
+          "target": "pkg/ajan/results"
+        }
+      ]
+    },
+    "tracesfx": {
+      "requires": [
+        "configfx"
+      ],
+      "files": [
+        {
+          "kind": "folder",
+          "provider": "github",
+          "source": "https://github.com/eser/ajan/tree/main/tracesfx",
+          "target": "pkg/ajan/tracesfx"
+        }
+      ]
+    },
+    "types": {
+      "files": [
+        {
+          "kind": "folder",
+          "provider": "github",
+          "source": "https://github.com/eser/ajan/tree/main/types",
+          "target": "pkg/ajan/types"
+        }
+      ]
+    }
+  } 
+}
